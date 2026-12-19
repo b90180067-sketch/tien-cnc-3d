@@ -1,0 +1,6 @@
+{
+  "name": "DMTG VSL Ø500×1000 — Trình mô phỏng máy tiện CNC 5 trục",
+  "description": "Trình mô phỏng 3D máy tiện CNC 5 trục DMTG/VSL Ø500×1000 chi tiết, tích hợp đường chạy dao thời gian thực và cơ chế nhập thông số tay chuẩn kỹ sư (MDI, G-code, Offset G54/Tool, Chu trình tiện, JOG/MPG).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
